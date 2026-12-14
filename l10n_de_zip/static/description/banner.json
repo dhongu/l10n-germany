@@ -3,5 +3,6 @@
   "summary": "City and region from the German postal code",
   "edition": "community",
   "features": ["German localities from GeoNames", "City and region from the PLZ", "Bulk link of existing contacts"],
-  "flag": "de"
+  "flag": "de",
+  "screenshot": "abstract"
 }
