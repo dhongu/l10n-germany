@@ -4,7 +4,7 @@
     "name": "Germany - City from ZIP",
     "summary": "German localities with postal code and region, filled in from the postal code",
     "version": "19.0.1.0.1",
-    "author": "Terrabit",
+    "author": "Terrabit, Dorin Hongu",
     "website": "https://www.terrabit.ro",
     "category": "Localization",
     "countries": ["de"],
